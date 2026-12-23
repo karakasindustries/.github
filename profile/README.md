@@ -1,36 +1,36 @@
 <div align="center">
 
-# KARAKAS INDUSTRIES
+<img src="https://raw.githubusercontent.com/karakasindustries/.github/main/profile/banner.svg" alt="Karakas Industries" width="100%">
 
-**Voice assistants · Web experiences · Hardware concepts**
+**Engineering ideas into reality.**
 
-[Website](https://karakas.dev) · [GitHub](https://github.com/yokarakas) · [Framer](https://www.framer.com/@yokarakas)
+[`WEBSITE`](https://karakas.dev) · [`GITHUB`](https://github.com/yokarakas) · [`FRAMER`](https://www.framer.com/@yokarakas)
 
 </div>
 
----
+## `> mission`
 
-## About
+An independent studio building at the intersection of software, design and hardware.
 
-Karakas Industries is an independent studio focused on turning ambitious ideas into working products, across software, design and hardware.
+## `> active_systems`
 
-## Projects
+| System | Role | Status | Access |
+|:--|:--|:--:|:--:|
+| **MARK LS** | Voice assistant | 🟢 Active | [Open](https://github.com/yokarakas/jarvis) |
+| **karakas.dev** | Web design and development | 🟡 In progress | [Open](https://karakas.dev) |
+| **Hardware Lab** | Concepts and prototypes | 🔵 Research | Soon |
 
-| Project | Description | Link |
-|---|---|---|
-| **MARK LS (Jarvis)** | Voice assistant project | [Repository](https://github.com/yokarakas/jarvis) |
-| **karakas.dev** | Web design and development | [Visit](https://karakas.dev) |
+## `> protocol`
 
-## Focus Areas
-
-- **AI & Voice:** natural, hands-free interaction
-- **Web:** clean, modern and responsive design
-- **Hardware:** early-stage concepts and prototypes
-
----
+```text
+01  IMAGINE   define the problem
+02  BUILD     ship a working prototype
+03  TEST      break it, then fix it
+04  EVOLVE    release the next mark
+```
 
 <div align="center">
 
-*Building the next idea, one commit at a time.*
+`KARAKAS INDUSTRIES // BUILDING THE NEXT MARK`
 
 </div>
